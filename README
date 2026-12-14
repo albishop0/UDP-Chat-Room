@@ -1,0 +1,11 @@
+This is my updated UDP chatroom code. 
+
+It allows for real-time audio communication from server to clients and vice versa.
+It also allows for text messaging between clients and the server.
+It is all based on UDP protocol, which makes it faster and more efficient for real-time communication.
+
+It consists of two files, server.py and client.py:
+server.py hosts the chat session and communicates with the client.
+client.py connects to the server through the IP address and port number of the server and allows for text and audio communication.
+
+My demonstration of my project will be included in the submission comments. 
